@@ -176,7 +176,7 @@ public class InspectionMinigame : MonoBehaviour
 
     public void FinishInspection()
     {
-        // Uncomment the line below if you also want Finish to wipe saved EXP/Level(This will be enabeled in further update):
+        // Uncomment the line below if Finish to wipe saved EXP/Level(This will be enabeled in further update):
         if (progressManager != null) 
             progressManager.ResetProgress();
 
